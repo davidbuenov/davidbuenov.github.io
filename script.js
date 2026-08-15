@@ -245,6 +245,7 @@ const langColors = {
   "Python": "#3572A5",
   "C++": "#f34b7d",
   "TypeScript": "#3178c6",
+  "Rust": "#dea584",
   "VBA": "#867db1",
   "Batchfile": "#c1f12e",
   "Markdown": "#083fa1",
