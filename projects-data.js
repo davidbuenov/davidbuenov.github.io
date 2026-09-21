@@ -9,7 +9,7 @@ const projectsData = [
     lang: "Rust",
     stars: 4,
     github: "https://github.com/davidbuenov/dbv-typst-editor",
-    demo: null,
+    demo: "https://davidbuenov.github.io/dbv-typst-editor/",
     tags: ["Rust", "Tauri v2", "Typst", "Desktop Editor", "CodeMirror 6", "PDF"],
     date: "2026-09-05T09:09:44Z"
   },
